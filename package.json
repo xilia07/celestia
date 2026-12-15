@@ -1,0 +1,33 @@
+{
+  "name": "celestia",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CELestia — Explore the Universe Beyond Imagination. An interactive, cinematic 3D universe exploration platform.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "data:exo": "node scripts/build-exo-snapshot.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.5.0",
+    "@react-three/fiber": "^9.3.0",
+    "@react-three/postprocessing": "^3.2.2",
+    "framer-motion": "^12.23.0",
+    "gsap": "^3.13.0",
+    "postprocessing": "^6.39.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.180.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
